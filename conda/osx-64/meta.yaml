@@ -12,11 +12,11 @@ build:
 
 requirements:
   build:
-    - python
+    - python {{PY_VER}}
     - setuptools
 
   run:
-    - python
+    - python {{PY_VER}}
     - menuinst
     - pangalactic.node >=4.4
 
